@@ -1,6 +1,6 @@
-import {speakCount} from './kids-sound.js';
-import {regroupControls,regroupScene,bindRegroup} from './kids-regroup.js';
-import {splitPlace,shareState,makeTen,nearHundred,clockAngles} from './kids-math.js';
+import {speakCount} from './kids-sound.js?v=kids-20261213';
+import {regroupControls,regroupScene,bindRegroup} from './kids-regroup.js?v=kids-20261213';
+import {splitPlace,shareState,makeTen,nearHundred,clockAngles} from './kids-math.js?v=kids-20261213';
 export const settings={count:6,a:3,b:2,sub:8,removed:new Set(),counted:new Set(),submode:'take',comparison:3,number:23,unpack:false,borrowStep:0,groups:3,per:4,total:12,people:3,given:0,den:4,parts:new Set([0]),pattern:'ab',start:2,step:2,reveal:false,shape:'triangle',angle:0,day:'shop',price:7,pay:10,hour:3,minute:0,length:6,method:'ten',first:9,second:6,small:7,twoDigit:23,nearA:98,nearB:97};
 const fmt=n=>n.toLocaleString('en-IN');
 const range=(key,label,min,max,value,step=1)=>`<label class="kid-range" for="k-${key}"><span>${label}</span><output id="out-${key}">${value}</output></label><input id="k-${key}" data-setting="${key}" type="range" min="${min}" max="${max}" step="${step}" value="${value}">`;

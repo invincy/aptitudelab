@@ -76,6 +76,8 @@ Star taps speak the counting sequence through device speech synthesis in English
 
 ## Illustrated learning app
 
+![Actual Kids Lab screens](docs/kids-review.png)
+
 The cream, pastel and purple interface uses the same generated bear in two poses. Individually interactive objects are DOM/SVG elements with reusable illustrated artwork; every displayed word and number is app text. The app remains buildless with no added runtime dependencies. Original advanced playground controls and all original practice questions remain accessible.
 
 - `dist/kids-catalog.js`: 30 topic definitions, 150 questions and research references.
@@ -85,6 +87,8 @@ The cream, pastel and purple interface uses the same generated bear in two poses
 - `dist/kids-sound.js` / `kids-narration.js`: one audio coordinator, cancellation and final-speed playback.
 - `dist/assets/`: compact transparent artwork and locally hosted OFL fonts.
 
-Recordings are generated through the existing authenticated Invincible voiceover tools. Aoede/calm/finalSpeed 1.1 clips play at rate 1; no second acceleration. Originals are preserved. Public lesson audio is loaded only when requested. Private signed download URLs must never be committed. `docs/narration-scripts.json` and the receipts retain the approved copy and production evidence. The old optional count-word generator remains available, but is not needed to use the recorded lesson narration.
+Recordings are generated through the existing authenticated Invincible voiceover tools. Aoede/calm/finalSpeed 1.1 clips play at rate 1; no second acceleration. Originals are preserved. Public lesson audio is loaded only when requested. Private signed download URLs must never be committed. `docs/narration-scripts.json` and the receipts retain the versioned copy and production evidence. The old optional count-word generator remains available, but is not needed to use the recorded lesson narration.
 
 See `docs/toolkit-selection.md` for checked capabilities and tool choices, and `docs/illustrated-learning-plan.md` for the 30-activity path and release acceptance. Browser checks use the host’s existing Playwright; they add no website dependency.
+
+The Kids entry point, styles and relative module imports share one release version query. Keep these versions aligned when shipping: this prevents a cached older audio module from breaking the new app, and keeps narration/counting on the same audio coordinator. `tests/kids-cache-browser.cjs` checks that contract.

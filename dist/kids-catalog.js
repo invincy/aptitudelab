@@ -1,6 +1,6 @@
-import {labs as originalLabs,challenges as originalChallenges,kidSources} from './kids-content.js';
-import {guLessons} from './kids-gu.js';
-import {addGujaratiQuestions} from './kids-gu-questions.js';
+import {labs as originalLabs,challenges as originalChallenges,kidSources} from './kids-content.js?v=kids-20261213';
+import {guLessons} from './kids-gu.js?v=kids-20261213';
+import {addGujaratiQuestions} from './kids-gu-questions.js?v=kids-20261213';
 export {kidSources};
 const b=(en,hi)=>({en,hi});
 const extra=[
@@ -51,6 +51,7 @@ const qs={
 for(const l of extra)challenges[l.id]=Array.from({length:5},(_,i)=>{const [p,v,w]=qs[l.id](i);const q=question(l.id,i,p,v,w);if(l.id==='subitize')q.visual={dots:v};return q;});
 addGujaratiQuestions(challenges,labs);
 export const researchSources=[
+ {name:'League of Japan Abacus Associations · Soroban',url:'https://www.shuzan.jp/english/preliminary/'},
  {name:'NRICH · Subitising',url:'https://nrich.maths.org/articles/subitising'},
  {name:'NRICH · Multiplication methods and crossing lines',url:'https://nrich.maths.org/problems/method-multiplying-madness'},
  {name:'University of Hawaiʻi · Area, lines, intersections and carrying',url:'https://pressbooks.oer.hawaii.edu/mathforelementaryteachers/chapter/area-model-for-multiplication/'},

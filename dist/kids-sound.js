@@ -1,4 +1,4 @@
-import {countRecordings} from './count-recordings.js';
+import {countRecordings} from './count-recordings.js?v=kids-20261213';
 let currentAudio=null;
 let playbackGeneration=0;
 let effectContext=null;

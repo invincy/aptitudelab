@@ -18,8 +18,8 @@ Every topic opens a real interactive activity. Default examples are deliberately
 - [x] Check all 30 activities in English, Hindi and Gujarati and all 150 practice answers in the browser.
 - [x] Check the four reference activities on phone, tablet and desktop.
 - [x] Check keyboard use, browser Back, rapid repeated taps, replay, mute, language state, stale callbacks and enlarged text.
-- [ ] Complete and verify all 60 requested narration clips.
-- [ ] Finish final screenshots, diff review and release checks.
+- [x] Complete and verify all 60 requested narration clips.
+- [x] Finish final screenshots, diff review and release checks.
 
 Actual recording coverage is in `narration-receipts.json`; failed generation jobs are not counted as finished. Source research and remaining platform/listening limits belong in the final QA record.
 

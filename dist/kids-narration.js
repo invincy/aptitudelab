@@ -1,5 +1,5 @@
-import {lessonRecordings} from './kids-recordings.js';
-import {playRecording,speakText,cancelSound,soundEnabled} from './kids-sound.js';
+import {lessonRecordings} from './kids-recordings.js?v=kids-20261213';
+import {playRecording,speakText,cancelSound,soundEnabled} from './kids-sound.js?v=kids-20261213';
 let version=0;
 // Narration timing uses the actual media clock, never chained setTimeout guesses.
 export function narration(id,locale,text,{onTime=()=>{},onEnd=()=>{},onStatus=()=>{}}={}){

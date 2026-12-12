@@ -19,4 +19,4 @@ The new toolkit API bridge was absent from the actual plugin catalogue. The test
 
 The existing service enforces one active recording and an hourly quota. A queued job is not a completed recording. Failed jobs and successful receipts are tracked separately; missing files remain visibly supported through text/device fallback until the release recording set is complete. Never submit a new paid request after an uncertain response: recover the same job/key first.
 
-All final recordings use the approved scripts in `narration-scripts.json`. No API key, access token, customer material or signed URL belongs in this public repository.
+All final recordings use the versioned scripts in `narration-scripts.json`. No API key, access token, customer material or signed URL belongs in this public repository.

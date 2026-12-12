@@ -1,6 +1,6 @@
-const {chromium}=require('playwright');const fs=require('node:fs');const {spawn}=require('node:child_process');const assert=require('node:assert/strict');
+const browserType=require('playwright')[process.env.BROWSER_ENGINE||'chromium'];const fs=require('node:fs');const {spawn}=require('node:child_process');const assert=require('node:assert/strict');
 (async()=>{const server=spawn(process.execPath,['server.mjs'],{stdio:['ignore','pipe','inherit']});await new Promise((r,j)=>{server.stdout.once('data',r);server.once('error',j);});let browser;try{
- browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_EXECUTABLE});const {labs,challenges}=await import('../dist/kids-catalog.js');const page=await browser.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ browser=await browserType.launch({headless:true,executablePath:process.env.BROWSER_EXECUTABLE||process.env.CHROMIUM_EXECUTABLE});const {labs,challenges}=await import('../dist/kids-catalog.js');const page=await browser.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.addInitScript(()=>localStorage.setItem('aptitudelab-count-sound','off'));let checked=0;
  for(const l of labs){await page.goto('http://127.0.0.1:4173/kids.html?lab='+l.id);await page.locator('#activity-primary').waitFor();
   if(l.id==='patterns')await page.locator('[data-action=CHOOSE][data-value="1"]').click();
