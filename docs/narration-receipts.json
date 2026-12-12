@@ -1,0 +1,152 @@
+{
+  "share-hi": {
+    "jobId": "vo_9f8e1a69bf0a103c2bfb846ea7b95aafe568ac8a0831fb1461949cd1b5a8b81b",
+    "durationSeconds": 22.199916666666667,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "1b4ed73ab6905745a0b4b872d90f01801a77fd7684ec25bc94c455e52fbd0c64",
+    "bytes": 445484,
+    "src": "audio/lessons/share-hi.mp3"
+  },
+  "patterns-hi": {
+    "jobId": "vo_961306a5e444c4fe711ae52ee0bfe892e6598f948b48d5627a6ff914f11ce7b6",
+    "durationSeconds": 16.91583333333333,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "b4d06803e69176138fa16de396616e90665c68ddfd4091e25cf4d60ee7526099",
+    "bytes": 339884,
+    "src": "audio/lessons/patterns-hi.mp3"
+  },
+  "everyday-hi": {
+    "jobId": "vo_5136ec16a275fa086b262ea716159d3db28ad7bb4b62d5291f202821e1173c3d",
+    "durationSeconds": 18.555041666666668,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "598521493168db4314aa1debc269f33ebbe09d1be55a661d9e630b3ed27b0314",
+    "bytes": 373004,
+    "src": "audio/lessons/everyday-hi.mp3"
+  },
+  "mental-hi": {
+    "jobId": "vo_dd33de458234616e42ec202f4224504fc842d9409003a9bf501a4d6bfff6902f",
+    "durationSeconds": 19.746041666666667,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "98ffc5272b45657db980db9d4a93e4cc2258279b7c7eb434799fc1eb616976ee",
+    "bytes": 396524,
+    "src": "audio/lessons/mental-hi.mp3"
+  },
+  "subitize-hi": {
+    "jobId": "vo_d4da8d66bbf04b8c79efa2b1fe9ebd6877473884bf9ba36c3c8e1db83cad4110",
+    "durationSeconds": 22.304458333333333,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "c12d205bc258789ac34f31249ab33e833ac7da7935fa11f1a78f4dbd42323755",
+    "bytes": 447884,
+    "src": "audio/lessons/subitize-hi.mp3"
+  },
+  "skip-hi": {
+    "jobId": "vo_ee78fab610ec67a86499c38ac820c833dc4e4d0b530c0c57d731c6d80dcbf635",
+    "durationSeconds": 21.322875,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "a77b46fa1322758d5ead26a99e5679d52a7291fa95d2e183f8524d938ae17e6c",
+    "bytes": 428204,
+    "src": "audio/lessons/skip-hi.mp3"
+  },
+  "bonds-hi": {
+    "jobId": "vo_cb03285f44f5dcbdabb8a0871c7a0f9fb14a66633f538dc8bee012174a88290e",
+    "durationSeconds": 20.236875,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "5480017bd1b18a462188cd4aba4417878feb65598ce17d64238541b7e26e1cee",
+    "bytes": 406604,
+    "src": "audio/lessons/bonds-hi.mp3"
+  },
+  "half-hi": {
+    "jobId": "vo_1b20a89ec8ae8b1dacb93de1fc92791ce82a42ac3ff5aace250c735ba434aca2",
+    "durationSeconds": 21.095625,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "3d1173382d2fc04e3b9d2ae0c835f88499c842d0e15869771ad2f1e56f163298",
+    "bytes": 423404,
+    "src": "audio/lessons/half-hi.mp3"
+  },
+  "count-hi": {
+    "jobId": "vo_86a2855fc6f7525633c245b9610e504d6bfba8d0369f81ff383fee687664f91c",
+    "durationSeconds": 21.87875,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "15d5e23e8e5423857366e899f9903c022669c32a7b047ca3e880c5f3b0126cbb",
+    "bytes": 439244,
+    "src": "audio/lessons/count-hi.mp3"
+  },
+  "compare-hi": {
+    "jobId": "vo_beb361b19efed82d4b053e55eca217428f90914eadfe1cbacfb3874a9afe566d",
+    "durationSeconds": 20.347791666666666,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "6b5473bea12aed521493c7bdfaac58a5880f5a570e5298b8508512ccf275a0ed",
+    "bytes": 408524,
+    "src": "audio/lessons/compare-hi.mp3"
+  },
+  "subtract-hi": {
+    "jobId": "vo_6ae2c73e0ca43a216fd07dc2c19c459e3f8e0e969ca83baefbb40cbd9fb14460",
+    "durationSeconds": 20.5955,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "d20e6b87131accfa46d842ecca588d2c68829f9253e02fa127dfb297b07af69a",
+    "bytes": 413804,
+    "src": "audio/lessons/subtract-hi.mp3"
+  },
+  "regroup-hi": {
+    "jobId": "vo_0961f8da4bd4508749bad378f08dbd7b88ca7b5bcc240a9af61f131261baeb3a",
+    "durationSeconds": 24.883041666666667,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "6e6c36e38284393334accf44c5a91eedde7db9c4bab6922ff35a12769ec6eda9",
+    "bytes": 499244,
+    "src": "audio/lessons/regroup-hi.mp3"
+  },
+  "add-hi": {
+    "jobId": "vo_c5746d2c4b11c1d28a6ac82f97f426308e4da1b38785bfef973b000c7edaa03a",
+    "durationSeconds": 20.737958333333335,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "57a0d8b36878653ce9090b94076e6eaa539eccda9ab5219b3fe5c9f11cd57dc1",
+    "bytes": 416684,
+    "src": "audio/lessons/add-hi.mp3"
+  },
+  "place-hi": {
+    "jobId": "vo_a2b7ff1d6f30cfa27129e36015b063b71f4b92cf4aaa50a85484267073d53237",
+    "durationSeconds": 19.724333333333334,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "c749ced9e4aee5bb6afc4734911fe7d81022eb8c44195ed83dd11220d629c3cb",
+    "bytes": 396044,
+    "src": "audio/lessons/place-hi.mp3"
+  },
+  "multiply-hi": {
+    "jobId": "vo_6d312ef54b8b3d5179b88fcc846eb086a8bce06eb3afb70347db079f39002415",
+    "durationSeconds": 19.208083333333335,
+    "finalSpeed": 1.1,
+    "speedApplied": true,
+    "playbackRate": 1,
+    "sha256": "689febb40142fb1beca95430b0a67612b2885ba6d4167436c3587f73553b7840",
+    "bytes": 385964,
+    "src": "audio/lessons/multiply-hi.mp3"
+  }
+}
