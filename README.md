@@ -2,7 +2,7 @@
 
 A bilingual, responsive competitive-exam learning MVP. Buildless ES modules: no package dependencies or API keys.
 
-Kids Lab is available at `/kids.html`, linked from the front page. It includes 13 bilingual interactive playgrounds and 65 original gentle practice questions, separate from the exam question bank and progress. Counting, comparing, addition, subtraction, tens and ones, visible carrying and borrowing, equal groups, fair sharing, fractions, patterns, shapes, money/time/measurement and Vedic/mental methods are all implemented. Browser read-aloud uses available device voices; voice and Hindi support vary by browser. No microphone or child account is used.
+Kids Lab is available at `/kids.html`, linked from the front page. It includes 30 illustrated interactive playgrounds and 150 original gentle practice questions, separate from the exam question bank and progress. Counting, comparing, addition, subtraction, tens and ones, visible carrying and borrowing, equal groups, fair sharing, fractions, patterns, shapes, money/time/measurement and Vedic/mental methods are all implemented. Hindi+English and Gujarati+English Aoede narration uses an effective 1.1× speed. Recording coverage is tracked in docs/narration-receipts.json; missing clips use clearly labelled device speech or visible instructions. The interface supports English, Hindi and Gujarati. No microphone or child account is used.
 
 The children's sequence is informed by NCERT foundational-stage guidance and official indexed teacher/textbook materials. Full textbook/handbook PDFs could not be retrieved during research; the source page records this limitation. Activities and questions are original. This is an introductory collection, not a complete school-grade curriculum.
 
@@ -52,7 +52,7 @@ No accounts, server database, analytics or cloud sync. Progress is stored under 
 
 Eight Node test cases cover bilingual content integrity, valid answer keys, scoring and penalties, exam/topic filtering, mastery windows, timer expiry arithmetic, storage recovery and shuffling. Browser QA covered lesson completion, a manipulated percentage slider, quiz feedback, submission and skipped results, timed setup and navigation, saved progress across reload, Hindi switching and a 390px mobile layout. Browser QA notes are in `QA.md`.
 
-The current suite has 30 passing tests, including percentage changes and Kids Lab content integrity, all permitted near-100 products, tens exchanges, sharing remainders, clock hands and guided regrouping. Kids Lab browser QA covered all 13 playgrounds, a full corrected-answer practice round, progress persistence, read-aloud dispatch, stage filters, and English/Hindi phone layouts.
+The expanded suite has 39 passing tests, including percentage changes and Kids Lab content integrity, all permitted near-100 products, tens exchanges, sharing remainders, clock hands and guided regrouping. Kids Lab browser QA covered all 13 playgrounds, a full corrected-answer practice round, progress persistence, read-aloud dispatch, stage filters, and English/Hindi phone layouts.
 
 ## Teaching view
 
@@ -63,7 +63,7 @@ Open `/kids.html?lab=regroup` for carrying and borrowing. Four steps show the or
 Expand the reviewed question bank and syllabus coverage; add account-based sync and question-level spaced repetition; build notification-specific full mocks with independently verified pattern metadata. Keep official-source review dates explicit and all questions original.
 
 
-Kids Lab uses one mobile app shell with four-card adventure shelves and Play / Understand / Try tabs. Countable practice objects must be touched before answer choices unlock. See KIDS_DESIGN.md for the shared rules.
+Kids Lab uses one cream storybook app shell with four topic-only cards per shelf. Selecting a card opens the interactive activity directly; no Play / Understand / Try tabs. Countable practice objects must be touched before answer choices unlock. See KIDS_DESIGN.md for the shared rules.
 
 
 ## Independent student hosting
@@ -74,6 +74,21 @@ The root opens a bilingual Kids Lab / Exam Prep choice. Exam Prep is at exams.ht
 
 Star taps speak the counting sequence through device speech synthesis in English or Hindi. Sound can be muted and the choice persists locally. Voices depend on the browser/device; visual counting always works. Rapid taps replace pending speech rather than build a delayed queue. Existing progress on the old host does not automatically transfer to the new domain; the old host's export remains available.
 
-## Teddy theme and Gemini Aoede setup
+## Illustrated learning app
 
-Kids Lab uses original SVG teddy guides and a shared soft pastel theme. Counting currently uses device speech; Gemini Aoede recordings have not been generated because no Gemini key is configured. To prepare them, set GEMINI_API_KEY in a secure local environment, then run node scripts/generate-count-voices.mjs. This makes 42 generation requests (0–20, English and Hindi), which may consume the account's API quota. Listen to the resulting audio before committing dist/audio/aoede and dist/count-recordings.js. The browser will then play these recordings on taps, with device speech as fallback. Never embed the key in the public website or commit it. No child data is sent to Gemini; generation uses only number words.
+![Actual Kids Lab screens](docs/kids-review.png)
+
+The cream, pastel and purple interface uses the same generated bear in two poses. Individually interactive objects are DOM/SVG elements with reusable illustrated artwork; every displayed word and number is app text. The app remains buildless with no added runtime dependencies. Original advanced playground controls and all original practice questions remain accessible.
+
+- `dist/kids-catalog.js`: 30 topic definitions, 150 questions and research references.
+- `dist/kids-state.js`: pure activity state and arithmetic.
+- `dist/kids-activity.js`: interactive DOM/SVG rendering.
+- `dist/kids-app.js`: navigation, focus, practice and existing browser-local storage.
+- `dist/kids-sound.js` / `kids-narration.js`: one audio coordinator, cancellation and final-speed playback.
+- `dist/assets/`: compact transparent artwork and locally hosted OFL fonts.
+
+Recordings are generated through the existing authenticated Invincible voiceover tools. Aoede/calm/finalSpeed 1.1 clips play at rate 1; no second acceleration. Originals are preserved. Public lesson audio is loaded only when requested. Private signed download URLs must never be committed. `docs/narration-scripts.json` and the receipts retain the versioned copy and production evidence. The old optional count-word generator remains available, but is not needed to use the recorded lesson narration.
+
+See `docs/toolkit-selection.md` for checked capabilities and tool choices, and `docs/illustrated-learning-plan.md` for the 30-activity path and release acceptance. Browser checks use the host’s existing Playwright; they add no website dependency.
+
+The Kids entry point, styles and relative module imports share one release version query. Keep these versions aligned when shipping: this prevents a cached older audio module from breaking the new app, and keeps narration/counting on the same audio coordinator. `tests/kids-cache-browser.cjs` checks that contract.

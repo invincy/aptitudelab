@@ -1,0 +1,302 @@
+[
+  {
+    "id": "count",
+    "title": "Let’s start counting",
+    "en": "Let’s count the stars. Touch each star only once. Say the next number with every touch. A counted star keeps its number. The last number tells us how many stars there are. When you finish, replay and check your counting.",
+    "hi": "चलो, stars गिनते हैं। हर star को सिर्फ एक बार touch करो। हर touch पर अगला number बोलो। जिस star को गिन लिया, उस पर उसका number दिखेगा। आखिरी number बताता है कि कुल कितने stars हैं। सब गिन लेने के बाद अपनी गिनती फिर से जाँच सकते हो।",
+    "gu": "ચાલો ગણીએ। દરેક star ને એક જ વાર touch કરો. દરેક વસ્તુને એક number મળે છે. છેલ્લો number કહે છે કે કુલ કેટલી વસ્તુઓ છે. એક પણ ન હોય તો zero. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "compare",
+    "title": "More, less or equal?",
+    "en": "Match one berry from each row. Make pairs until the smaller row runs out. The row with berries left without partners has more. When nothing is left unmatched, the groups are equal. Look at the comparison symbol after matching.",
+    "hi": "दोनों rows से एक-एक berry की जोड़ी बनाओ। छोटी row खत्म होने तक जोड़ियां मिलाओ। जिस row में बिना साथी berries बचें, उसमें ज्यादा हैं। कोई बिना साथी न बचे तो groups बराबर हैं। जोड़ियां बनने पर comparison का symbol देखो।",
+    "gu": "વધારે, ઓછું કે સરખું?। બંને rows માંથી એક-એકની જોડી કરો. એક group ની દરેક વસ્તુને બીજા group માં સાથી આપો. જ્યાં સાથી વગર વસ્તુ બચે ત્યાં વધારે છે. કોઈ વસ્તુ સાથી વગર ન બચે તો બંને સરખાં છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "add",
+    "title": "What is addition?",
+    "en": "These two groups belong together. Touch a ball in the second bowl to move it into the first. The balls move, but none disappear. Count the new group. Joining groups is addition. You can replay, or change the numbers to try another sum.",
+    "hi": "इन दोनों groups को मिलाते हैं। दूसरे bowl की ball को touch करके पहले bowl में लाओ। Balls की जगह बदलती है, कोई गायब नहीं होती। अब मिला हुआ group गिनो। Groups मिलाना addition है। Replay करके या numbers बदलकर फिर कोशिश करो।",
+    "gu": "જોડવાનું શીખીએ। બંને groups ને ભેગા કરો. Addition માં groups ભેગા થાય છે. એક bowl ની balls બીજા bowl માં લાવો. જગ્યાઓ બદલાય છે, કોઈ ball વધતી કે ખોવાતી નથી. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "subtract",
+    "title": "What is subtraction?",
+    "en": "We start with a group of balloons. Touch a balloon to take it away. Watch which balloons leave and which remain. The number left is the starting number minus the number taken away. Stop when you have removed the requested amount, then replay to bring them all back.",
+    "hi": "हम balloons के group से शुरू करते हैं। Balloon को touch करके हटाओ। देखो कौन गया और कौन बचा। बची संख्या, starting number में से हटाए balloons घटाने पर मिलती है। जितने हटाने को कहा है, उतने हटाकर रुक जाओ। Replay से सब वापस आएंगे।",
+    "gu": "બાદબાકી શીખીએ। કહેલા balloons દૂર કરો. Subtraction માં શરૂઆતના group માંથી વસ્તુઓ દૂર કરીએ છીએ. શરૂઆતની સંખ્યા, દૂર કરેલી સંખ્યા અને બાકી રહેલી સંખ્યા એક જ વાતના ભાગ છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "place",
+    "title": "Tens & ones",
+    "en": "Look at tens and ones. Each long rod is a group of ten small units. Open one ten into ten separate ones. The arrangement changes, but the total value does not. That exchange helps when we need more loose ones for subtraction.",
+    "hi": "Tens और ones देखो। हर लंबी rod में ten छोटी units हैं। One ten को खोलकर ten अलग ones बनाओ। जगह बदलती है, total value नहीं। Subtraction में खुली ones कम पड़ें, तब यह exchange काम आता है।",
+    "gu": "Tens અને ones। એક ten ખોલીને જુઓ. Ten ones મળીને one ten બને છે. One ten ને ten અલગ ones માં બદલવાથી total value બદલાતી નથી. Subtraction માં આ exchange મદદરૂપ થાય છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "regroup",
+    "title": "Carry & regroup",
+    "en": "First notice the tens and ones in the numbers. Move through the explanation one step at a time. For addition, exchange ten loose ones for one ten. For subtraction, open a ten when there are not enough loose ones. Exchanging preserves value. Adding or removing changes the total.",
+    "hi": "पहले numbers की tens और ones पहचानो। Explanation में एक-एक step आगे बढ़ो। Addition में ten खुली ones को one ten बनाओ। Subtraction में ones कम पड़ें तो one ten खोलो। Exchange से value नहीं बदलती। जोड़ने या हटाने से total बदलता है।",
+    "gu": "Carry અને exchange। એક-એક step આગળ વધો. Addition માં ten ખુલ્લી ones ને one ten બનાવીએ. Subtraction માં ones ઓછી પડે તો one ten ખોલીએ. Exchange કરવાથી value બદલાતી નથી. ઉમેરવાથી કે દૂર કરવાથી total બદલાય છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "multiply",
+    "title": "What is multiplication?",
+    "en": "Build equal groups. Touch each empty bowl to fill it with the same number of berries. Count how many groups you made, and how many berries are in every group. Multiplication counts all the equal groups together. Every bowl must have the same amount.",
+    "hi": "बराबर groups बनाते हैं। हर खाली bowl को touch करके उतनी ही berries रखो। कितने groups बने, और हर group में कितनी berries हैं, यह देखो। सभी बराबर groups का total निकालना multiplication है। हर bowl में बराबर berries होनी चाहिए।",
+    "gu": "ગુણાકાર શીખીએ। દરેક bowl માં સરખી berries રાખો. Multiplication સરખા groups નું total ગણે છે. Groups કેટલા અને દરેકમાં કેટલી વસ્તુઓ, એ બંને ધ્યાનમાં રાખો. દરેક bowl માં સરખી berries હોવી જોઈએ. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "share",
+    "title": "Share fairly",
+    "en": "Share the berries fairly. Give one berry to the next friend, then continue around the bowls. Every friend should receive the same amount. Stop when another complete round is not possible. Anything still in the pool is the remainder, not an extra share for one friend.",
+    "hi": "Berries बराबर बांटो। अगले साथी को one berry दो, फिर बारी-बारी सभी bowls में रखो। हर साथी को बराबर मिलना चाहिए। जब सभी को एक और berry देना संभव न हो, रुक जाओ। Pool में बची berries remainder हैं, किसी एक को extra मत दो।",
+    "gu": "સરખે ભાગે વહેંચીએ। વારાફરતી દરેકને એક berry આપો. બધા મિત્રોનો ભાગ સરખો હોવો જોઈએ. ફરીથી બધાને એક-એક આપી ન શકાય ત્યારે રોકાઓ. Pool માં જે બચે તે remainder છે, કોઈ એકને extra આપશો નહીં. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "fractions",
+    "title": "Parts of a whole",
+    "en": "This whole is split into equal parts. Touch a part to select it, and touch it again to unselect it. The top number counts selected parts. The bottom number counts all equal parts in the whole. Fractions only describe fair parts when the pieces are equal.",
+    "hi": "यह whole बराबर parts में बंटा है। किसी part को touch करके चुनो, दोबारा touch से हटाओ। ऊपर का number चुने parts गिनता है। नीचे का number whole के सभी बराबर parts गिनता है। Fraction में pieces बराबर होना जरूरी है।",
+    "gu": "આખાના સરખા ભાગ। સરખા parts ને touch કરીને પસંદ કરો. Fraction માં ઉપરનો number પસંદ કરેલા ભાગ ગણે છે. નીચેનો number whole ના કુલ સરખા ભાગ ગણે છે. બધા ભાગનું માપ સરખું હોવું જરૂરી છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "patterns",
+    "title": "Pattern detectives",
+    "en": "Look for the small part that repeats. Say the shapes in order, then choose the shape that should come next. If your first choice does not fit, look at the repeating part again. Change the pattern when you are ready for another puzzle.",
+    "hi": "जो छोटा हिस्सा बार-बार आता है, उसे खोजो। Shapes को क्रम से बोलो, फिर अगला shape चुनो। पहली choice सही न हो तो दोहराता हिस्सा फिर देखो। तैयार होने पर pattern बदलकर दूसरी पहेली करो।",
+    "gu": "Pattern શોધીએ। આગળ કયો shape આવશે? વારંવાર આવતો નાનો ભાગ ઓળખો. Shapes ક્રમમાં બોલો અને આગળનો shape પસંદ કરો. પહેલી choice ન મળે તો pattern ફરી જુઓ. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "shapes",
+    "title": "Shape explorers",
+    "en": "Explore the shape. Touch each corner once and notice the sides that meet there. Rotate the shape and look again. Turning a shape does not change how many corners it has. A circle has a curved boundary and no corners.",
+    "hi": "Shape को ध्यान से देखो। हर corner को एक बार touch करो और मिलने वाली sides देखो। Shape घुमाकर फिर पहचानो। घुमाने से corners की संख्या नहीं बदलती। Circle की boundary गोल है और कोई corner नहीं होता।",
+    "gu": "Shapes ઓળખીએ। દરેક corner ને એક વાર touch કરો. જ્યાં sides મળે છે ત્યાં corner હોય છે. Shape ફેરવવાથી તેના corners ની સંખ્યા બદલાતી નથી. Circle ની boundary ગોળ હોય છે, તેમાં corner નથી. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "everyday",
+    "title": "Maths around us",
+    "en": "Measure the pencil. Begin at zero on the ruler. Look at where the pencil ends, and touch that mark. Count equal centimetre spaces rather than counting all the printed marks. Change the pencil length and try again.",
+    "hi": "Pencil की length नापो। Ruler के zero से शुरू करो। Pencil जहां खत्म होती है, वह mark touch करो। सभी marks गिनने के बजाय बराबर centimetre के spaces गिनो। Pencil की length बदलकर फिर कोशिश करो।",
+    "gu": "રોજનું maths। Pencil ના અંતનો mark પસંદ કરો. Ruler ના zero થી માપવાનું શરૂ કરો. Pencil જ્યાં પૂરી થાય ત્યાંનો mark જુઓ. Marks ની સંખ્યા નહીં, સરખા centimetre spaces ગણો. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "mental",
+    "title": "Vedic & mental maths",
+    "en": "Try a visual method for multiplying numbers close to one hundred. Find each gap from one hundred. Remove the matching strips from a hundred by hundred square. Their overlap was removed twice, so restore it once. Add the place-value parts to get the product.",
+    "hi": "Hundred के पास वाले numbers के multiplication को चित्र से समझें। दोनों का hundred से gap निकालो। Hundred by hundred square से दोनों strips हटाओ। उनका साझा हिस्सा दो बार हट गया, इसलिए one time वापस जोड़ो। Place-value parts जोड़कर product निकालो।",
+    "gu": "Vedic અને mental maths। Hundred થી બંનેના gaps શોધો. Hundred નજીકના numbers માટે hundred by hundred square માંથી બે strips દૂર કરો. તેમનો overlap બે વાર દૂર થયો છે, તેથી એક વાર પાછો ઉમેરો. પછી place-value parts જોડો. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "zero",
+    "title": "What is zero?",
+    "en": "Take every berry out of the basket. Count how many remain after each touch. When the last berry leaves, none are left. We write zero to show that the basket is empty. Replay fills it again so you can explore the idea once more.",
+    "hi": "Basket की हर berry हटाओ। हर touch के बाद कितनी बचीं, देखो। आखिरी berry जाने पर एक भी नहीं बचती। खाली basket दिखाने के लिए zero लिखते हैं। Replay से basket फिर भर जाएगी।",
+    "gu": "Zero શું છે?। Basket ખાલી કરો. દરેક berry દૂર કર્યા પછી કેટલી બચે છે તે જુઓ. છેલ્લી berry દૂર થાય ત્યારે એક પણ બાકી નથી. ખાલી group બતાવવા zero લખીએ છીએ. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "subitize",
+    "title": "Spot the number",
+    "en": "Look at the dots as a small picture. Notice their pattern. Hide them when you are ready, then choose how many you saw. You can show them again whenever you want. Recognising a small amount without counting each dot is called subitising. There is no timer to beat.",
+    "hi": "Dots को छोटे चित्र की तरह देखो। उनका pattern पहचानो। तैयार होने पर छिपाओ, फिर जितने देखे वह number चुनो। कभी भी फिर दिखा सकते हो। हर dot को अलग गिने बिना छोटी मात्रा पहचानना subitising है। यहां जल्दी करने की दौड़ नहीं है।",
+    "gu": "એક નજરમાં ઓળખો। જુઓ, છુપાવો અને number પસંદ કરો. Dots ને નાના ચિત્રની જેમ જુઓ. દરેક dot અલગ ગણ્યા વગર નાની માત્રા ઓળખવી એ subitising છે. જ્યારે જોઈએ ત્યારે ફરી બતાવી શકો છો. અહીં ઝડપની કોઈ સ્પર્ધા નથી. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "numberline",
+    "title": "Hop along numbers",
+    "en": "Find the starting number on the path. A step to the right adds one. A step to the left takes one away. Move towards the target and watch your current number change. Try moving back as well: addition and subtraction can undo one another.",
+    "hi": "Path पर starting number खोजो। दाईं ओर एक कदम से one जुड़ता है। बाईं ओर एक कदम से one घटता है। Target की ओर चलो और current number बदलता देखो। वापस भी चलकर देखो, addition और subtraction एक-दूसरे को undo कर सकते हैं।",
+    "gu": "Numbers પર ચાલીએ। એક-એક પગલું આગળ કે પાછળ ચાલો. જમણી તરફ એક પગલું લેવાથી one ઉમેરાય છે. ડાબી તરફ એક પગલું લેવાથી one ઘટે છે. Target સુધી જાઓ અને બદલાતો current number જુઓ. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "skip",
+    "title": "Count in jumps",
+    "en": "Instead of counting one at a time, take equal jumps. Every jump adds the same amount. Watch the landing numbers appear along the path. Counting equal jumps connects skip counting with multiplication. Try twos, fives or tens using the number choices.",
+    "hi": "एक-एक गिनने के बजाय बराबर jumps लो। हर jump में उतना ही amount जुड़ता है। Path पर उतरने वाले numbers देखो। बराबर jumps गिनना skip counting को multiplication से जोड़ता है। Number choices से twos, fives और tens आजमाओ।",
+    "gu": "સરખા jumps માં ગણીએ। Twos, fives કે tens ના jumps લો. દરેક jump માં સરખો amount ઉમેરાય છે. જ્યાં ઉતરો તે numbers જુઓ. સરખા jumps ગણવાથી skip counting અને multiplication નો સંબંધ સમજાય છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "bonds",
+    "title": "Friends that make ten",
+    "en": "This frame has ten spaces. Some are already full. Touch each empty space to fill it. Count how many you added to make ten. The original amount and the missing amount are number friends that make ten. Replay with a different starting amount.",
+    "hi": "इस frame में ten जगहें हैं। कुछ पहले से भरी हैं। हर खाली जगह को touch करके भरो। Ten बनाने के लिए कितनी जोड़ीं, गिनो। पहले का amount और missing amount, ten बनाने वाले number friends हैं। दूसरे starting amount से फिर खेलो।",
+    "gu": "Ten ના મિત્રો। Ten-frame ની ખાલી જગ્યાઓ ભરો. Frame માં ten જગ્યાઓ છે. કેટલીક ભરેલી છે. બાકી જગ્યાઓ ભરીને જુઓ કે ten બનાવવા કેટલી ઉમેરવી પડી. શરૂઆતનો amount અને missing amount મળીને ten થાય છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "double",
+    "title": "Make a double",
+    "en": "Make a second group that matches the first. Add one berry at a time until both groups are equal. Putting two copies of the same group together makes a double. Count both groups to check the total. Then change the first group and try again.",
+    "hi": "पहले जैसा दूसरा group बनाओ। एक-एक berry जोड़ो, जब तक दोनों groups बराबर न हों। एक जैसे दो groups मिलाना double है। दोनों groups गिनकर total जांचो। फिर पहला group बदलकर दोबारा कोशिश करो।",
+    "gu": "Double બનાવીએ। પહેલા જેટલો બીજો group બનાવો. એક-એક berry ઉમેરીને બીજા group ને પહેલા જેવો બનાવો. સરખા બે groups ભેગા કરવાથી double મળે છે. બંને groups ગણીને total તપાસો. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "half",
+    "title": "Share into halves",
+    "en": "Share the berries between two friends, one at a time. Keep taking turns so the shares stay fair. When the pool is empty, compare both bowls. Each friend has half of the starting amount. Putting the halves back together gives the original whole.",
+    "hi": "Berries दो साथियों में एक-एक करके बांटो। बारी बदलते रहो ताकि बंटवारा बराबर हो। Pool खाली होने पर दोनों bowls देखो। हर साथी के पास starting amount का half है। दोनों halves मिलाने पर वही पूरा group लौट आता है।",
+    "gu": "Half-half વહેંચીએ। બે મિત્રોમાં સરખે ભાગે વહેંચો. વારાફરતી બંને મિત્રોને એક-એક berry આપો. Pool ખાલી થાય ત્યારે બંને bowls સરખા હોવા જોઈએ. દરેક પાસે શરૂઆતના amount નો half છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "odd",
+    "title": "Find the pairs",
+    "en": "Help every berry find a partner. Touch a pair to connect it. If all berries can be paired, the number is even. If one berry is left without a partner, it is odd. Change the group size to see how odd and even numbers alternate.",
+    "hi": "हर berry का साथी खोजो। जोड़ी को touch करके मिलाओ। सभी berries की जोड़ियां बनें तो number even है। One berry बिना साथी बचे तो number odd है। Group size बदलकर odd और even का क्रम देखो।",
+    "gu": "જોડીઓ બનાવીએ। દરેક berry નો સાથી શોધો. બધી berries ની જોડીઓ બની જાય તો number even છે. One berry સાથી વગર બચે તો number odd છે. Group size બદલીને બંનેનો ફરક જુઓ. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "clock",
+    "title": "Tell the time",
+    "en": "Read the clock hands. The short purple hand shows hours. The long green hand shows minutes. Move five minutes at a time towards the target time. Notice that the hour hand moves a little too. It does not wait still until the next hour.",
+    "hi": "घड़ी की सुइयां पढ़ो। छोटी purple सुई hours दिखाती है। लंबी green सुई minutes दिखाती है। Five minutes आगे बढ़ाकर target time बनाओ। ध्यान दो, hour hand भी थोड़ा चलती है। वह अगले hour तक स्थिर नहीं रहती।",
+    "gu": "સમય બતાવીએ। ઘડિયાળના hands આગળ કરો. નાનો purple hand hours અને લાંબો green hand minutes બતાવે છે. Five minutes આગળ કરવાથી hour hand પણ થોડો આગળ ખસે છે. તે આખો hour સ્થિર રહેતો નથી. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "money",
+    "title": "Visit the little shop",
+    "en": "Visit our little shop. Look at the price, then tap coins to pay. Each coin adds its printed value to the amount paid. If you have not paid enough, find how much is missing. If you pay more than the price, the difference is your change.",
+    "hi": "हमारी छोटी shop चलो। Price देखो, फिर coins touch करके पैसे दो। हर coin की लिखी value, paid amount में जुड़ती है। कम पैसे दिए हों तो missing amount देखो। Price से ज्यादा देने पर अंतर के पैसे change में वापस मिलेंगे।",
+    "gu": "નાની shop માં ચાલો। Berries ની કિંમત ચૂકવો. Coins પર લખેલી values જોડો. Price કરતાં ઓછું આપ્યું હોય તો કેટલું missing છે તે જુઓ. વધારે આપ્યું હોય તો આપેલા પૈસા અને price નો ફરક change માં પાછો મળે છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "symmetry",
+    "title": "Make a mirror picture",
+    "en": "Look at the mirror line in the middle. Copy each coloured tile to the matching place on the other side. Its reflection must be the same distance from the line. Touch the matching tiles to complete the picture. The two halves should look like mirror partners.",
+    "hi": "बीच की mirror line देखो। हर coloured tile को दूसरी तरफ सही जगह copy करो। Reflection की line से दूरी उतनी ही होनी चाहिए। Matching tiles touch करके चित्र पूरा करो। दोनों halves आईने के साथियों जैसे दिखने चाहिए।",
+    "gu": "Mirror ચિત્ર બનાવીએ। બીજી તરફ સરખા અંતરે tile ભરો. Mirror line ની બીજી તરફ એટલા જ અંતરે reflection બને છે. દરેક coloured tile સામે યોગ્ય tile પસંદ કરીને બંને halves સરખા કરો. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "balance",
+    "title": "Find the missing number",
+    "en": "The equals sign tells us both sides have the same value. One side has a missing amount. Add or remove one at a time until both sides balance. Read the whole equation when they match. An equation is a statement of equal values, not just an instruction to calculate.",
+    "hi": "Equals sign कहता है कि दोनों तरफ value बराबर है। एक तरफ कुछ amount missing है। One जोड़ो या हटाओ, जब तक दोनों तरफ balance न हो। बराबर होने पर पूरी equation पढ़ो। Equation दोनों तरफ बराबर value का statement है।",
+    "gu": "છુપાયેલો number શોધો। બંને sides ની value સરખી કરો. Equals sign બતાવે છે કે બંને sides ની value સરખી છે. Missing amount શોધવા one ઉમેરો કે દૂર કરો. સરખું થાય ત્યારે આખી equation વાંચો. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "complement",
+    "title": "Friends that make 100",
+    "en": "Find the number that completes one hundred. First bridge from the starting number to the next ten. Then bridge from that ten to one hundred. Add the two gaps. The starting amount and its complement together make one hundred. Check by adding them back.",
+    "hi": "Hundred पूरा करने वाला number खोजो। पहले starting number से अगली ten तक जाओ। फिर उस ten से hundred तक पहुंचो। दोनों gaps जोड़ो। Starting amount और उसका complement मिलकर hundred बनाते हैं। वापस जोड़कर जांचो।",
+    "gu": "Hundred ના મિત્રો। Hundred સુધીનો gap શોધો. પહેલા starting number થી આગળની ten સુધી જાઓ. પછી ત્યાંથી hundred સુધી જાઓ. બંને gaps જોડો. Starting amount અને complement મળીને hundred થાય છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "eleven",
+    "title": "Multiply by eleven",
+    "en": "Multiplying by eleven means ten groups and one more group. First multiply the number by ten. Then add one copy of the original number. Combine the columns carefully. If a column reaches ten, carry into the next place. This explains the shortcut even when the digits need carrying.",
+    "hi": "Eleven से multiply यानी ten groups और one group और। पहले number को ten से multiply करो। फिर original number की one copy जोड़ो। Columns ध्यान से मिलाओ। किसी column में ten होने पर आगे carry करो। इसी वजह से carry वाले numbers में भी shortcut काम करता है।",
+    "gu": "Eleven થી multiply। Ten groups અને એક group વધુ. પહેલા number ને ten થી multiply કરો. પછી original number ની one copy ઉમેરો. કોઈ column માં ten થાય તો આગળ carry કરો. Digits ને ફક્ત ચોંટાડશો નહીં. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "squarefive",
+    "title": "Square numbers ending in 5",
+    "en": "Explore squares of two-digit numbers ending in five. Find the tens digit. Multiply it by the next whole number. Multiply that result by one hundred, then add twenty-five. The rule comes from expanding the square of ten n plus five. Use the steps to understand the place values.",
+    "hi": "Five पर खत्म two-digit numbers का square समझें। Tens digit खोजो। उसे अगले whole number से multiply करो। Result को hundred से multiply करके twenty-five जोड़ो। यह rule, ten n plus five के square को खोलने से आता है। Steps में place values समझो।",
+    "gu": "Five વાળા numbers નો square। Shortcut પાછળનું કારણ જુઓ. Five પર પૂરા થતા two-digit number માં tens digit ને તેના પછીના whole number થી multiply કરો. Result ને hundred થી multiply કરીને twenty-five ઉમેરો. આ rule place value પરથી આવે છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "lines",
+    "title": "Multiply with crossing lines",
+    "en": "Build crossing lines for the digits. Count crossings in the hundreds group, the tens groups and the ones group. These are partial products, not just separate digits to join. Carry when a group reaches ten. A zero digit makes no lines but keeps its place. This visual method is often called Japanese line multiplication.",
+    "hi": "Digits के crossing lines बनाओ। Hundreds, tens और ones वाले groups के crossings गिनो। ये partial products हैं, चिपकाने वाले अलग digits नहीं। Group में ten होने पर carry करो। Zero digit की line नहीं होती, लेकिन उसकी जगह बनी रहती है। इसे अक्सर Japanese line multiplication कहते हैं।",
+    "gu": "Crossing lines થી multiply। Lines બનાવો, crossings ગણો. દરેક digit નું line bundle બને છે. Hundreds, tens અને ones ના crossings partial products છે. સરખી place values જોડો અને ten થાય ત્યારે carry કરો. Zero માટે line નથી, પણ તેની જગ્યા રહે છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  },
+  {
+    "id": "soroban",
+    "title": "Meet the Japanese abacus",
+    "en": "Meet the soroban, a Japanese abacus. Each rod has one upper bead worth five, and four lower beads worth one each. Only beads moved towards the central beam count. The left rod shows tens and the right shows ones. Touch beads to build the target number. Watch the value change.",
+    "hi": "Soroban, Japanese abacus से मिलो। हर rod पर ऊपर का one bead five है और नीचे के four beads one-one हैं। बीच की पट्टी की ओर आए beads ही गिने जाते हैं। Left rod tens और right rod ones दिखाती है। Beads touch करके target number बनाओ। बदलती value देखो।",
+    "gu": "Japanese abacus ઓળખીએ। Beads ને વચ્ચેની beam તરફ લાવો. Soroban માં દરેક rod પર ઉપરનો one bead five છે અને નીચેના four beads one-one છે. Beam તરફ આવેલા beads જ ગણાય છે. Left rod tens અને right rod ones બતાવે છે. Replay કરીને ફરી અજમાવી શકો છો.",
+    "speaker": "Aoede",
+    "delivery": "calm",
+    "finalSpeed": 1.1
+  }
+]

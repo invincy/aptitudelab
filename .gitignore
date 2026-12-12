@@ -5,3 +5,8 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+artifacts/
+
+__pycache__/
+*.pyc

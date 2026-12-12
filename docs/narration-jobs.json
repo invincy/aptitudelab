@@ -1,0 +1,678 @@
+[
+  {
+    "id": "count",
+    "locale": "hi",
+    "jobId": "vo_86a2855fc6f7525633c245b9610e504d6bfba8d0369f81ff383fee687664f91c",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "count-hi"
+    ]
+  },
+  {
+    "id": "compare",
+    "locale": "hi",
+    "jobId": "vo_beb361b19efed82d4b053e55eca217428f90914eadfe1cbacfb3874a9afe566d",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "compare-hi"
+    ]
+  },
+  {
+    "id": "add",
+    "locale": "hi",
+    "jobId": "vo_60cb059570d74c209eab3dc0bbb4a3263254346105361e8a3824aaa86034e9ee",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "subtract",
+    "locale": "hi",
+    "jobId": "vo_6ae2c73e0ca43a216fd07dc2c19c459e3f8e0e969ca83baefbb40cbd9fb14460",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "subtract-hi"
+    ]
+  },
+  {
+    "id": "place",
+    "locale": "hi",
+    "jobId": "vo_de9ee02e13e8015efc0cf1b2ca1649dc8cc744b409ffafbd1171e5fa7ca0a648",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "regroup",
+    "locale": "hi",
+    "jobId": "vo_0961f8da4bd4508749bad378f08dbd7b88ca7b5bcc240a9af61f131261baeb3a",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "regroup-hi"
+    ]
+  },
+  {
+    "id": "multiply",
+    "locale": "hi",
+    "jobId": "vo_08ee5e91deb08eb3e49f2bfa0b1219d8b6d328310b03ca7e4abc7b0c6718fc62",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "share",
+    "locale": "hi",
+    "jobId": "vo_9f8e1a69bf0a103c2bfb846ea7b95aafe568ac8a0831fb1461949cd1b5a8b81b",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "share-hi"
+    ]
+  },
+  {
+    "id": "fractions",
+    "locale": "hi",
+    "jobId": "vo_51a9c9fba135f7a1af1ddefef145506942907e48c72b2f4758d286e0163ed23f",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "patterns",
+    "locale": "hi",
+    "jobId": "vo_961306a5e444c4fe711ae52ee0bfe892e6598f948b48d5627a6ff914f11ce7b6",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "patterns-hi"
+    ]
+  },
+  {
+    "id": "shapes",
+    "locale": "hi",
+    "jobId": "vo_9f4c324be58871d09af0796844224da1f4d70bf4f1b9e5ebf15b63dd2eca8855",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "everyday",
+    "locale": "hi",
+    "jobId": "vo_5136ec16a275fa086b262ea716159d3db28ad7bb4b62d5291f202821e1173c3d",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "everyday-hi"
+    ]
+  },
+  {
+    "id": "mental",
+    "locale": "hi",
+    "jobId": "vo_dd33de458234616e42ec202f4224504fc842d9409003a9bf501a4d6bfff6902f",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "mental-hi"
+    ]
+  },
+  {
+    "id": "zero",
+    "locale": "hi",
+    "jobId": "vo_85ee354b2d0375683f66d8ac50adf3def13b6d8d276cd501603893aaf7a6cbdc",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "subitize",
+    "locale": "hi",
+    "jobId": "vo_d4da8d66bbf04b8c79efa2b1fe9ebd6877473884bf9ba36c3c8e1db83cad4110",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "subitize-hi"
+    ]
+  },
+  {
+    "id": "numberline",
+    "locale": "hi",
+    "jobId": "vo_954c0bfd2ea6d6279f29b51eb791eddbce6ea117dab461d1b6f85c15a9ce508a",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "skip",
+    "locale": "hi",
+    "jobId": "vo_ee78fab610ec67a86499c38ac820c833dc4e4d0b530c0c57d731c6d80dcbf635",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "skip-hi"
+    ]
+  },
+  {
+    "id": "bonds",
+    "locale": "hi",
+    "jobId": "vo_cb03285f44f5dcbdabb8a0871c7a0f9fb14a66633f538dc8bee012174a88290e",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "bonds-hi"
+    ]
+  },
+  {
+    "id": "double",
+    "locale": "hi",
+    "jobId": "vo_21f030b67595a1ae6c1e53d309dda1e1b6c8e5e52648ca8f4bd6dc8fa20c683e",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "half",
+    "locale": "hi",
+    "jobId": "vo_1b20a89ec8ae8b1dacb93de1fc92791ce82a42ac3ff5aace250c735ba434aca2",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "half-hi"
+    ]
+  },
+  {
+    "id": "odd",
+    "locale": "hi",
+    "jobId": "vo_bed138578ad59364f670c7f0dd3412f3278c8e6ad45e86b7d5553c9c382b1a33",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "clock",
+    "locale": "hi",
+    "jobId": "vo_9dd946ced039494f0e9282db483b5771f741d5ea7167b173b0111579609c68cc",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "money",
+    "locale": "hi",
+    "jobId": "vo_fcc5553d7accaa7e81ed66490e6a808f0c0cc0f5dd25c248cd6d17967b05b741",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "symmetry",
+    "locale": "hi",
+    "jobId": "vo_64128d6b7615a040402618a833c1c82a36adfc9107b23497e6a8d2964d9140aa",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "balance",
+    "locale": "hi",
+    "jobId": "vo_764c1f9054cbede26aa022857425726d5bedb0ca0659e562274317837bd4f79f",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "complement",
+    "locale": "hi",
+    "jobId": "vo_68523682ab276ff460a9d8e4efb41af6cdcee4f0e89360c167cf4562ebe9057b",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "eleven",
+    "locale": "hi",
+    "jobId": "vo_3081d33ed1b7baf3a4dfb328961abf7f6f0719cd1507cc5bcb30c2c308f1be5c",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "squarefive",
+    "locale": "hi",
+    "jobId": "vo_10d6a518eef1cb0cd421ae24fbc2e9cb70a621fe9f9bd55db43c3d9819403e51",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "lines",
+    "locale": "hi",
+    "jobId": "vo_1383f612a2ea29a6697fda62ceaaee404e0b85df73fb57cb8727cabe8298dae0",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "soroban",
+    "locale": "hi",
+    "jobId": "vo_7345d3caadf56648241e10674eee4620c2fff96d6ac1ea3d8c4703b43575c2e3",
+    "status": "failed",
+    "attachedClips": [],
+    "attached": false
+  },
+  {
+    "id": "add",
+    "locale": "hi",
+    "jobId": "vo_c5746d2c4b11c1d28a6ac82f97f426308e4da1b38785bfef973b000c7edaa03a",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "add-hi"
+    ]
+  },
+  {
+    "id": "place",
+    "locale": "hi",
+    "jobId": "vo_a2b7ff1d6f30cfa27129e36015b063b71f4b92cf4aaa50a85484267073d53237",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "place-hi"
+    ]
+  },
+  {
+    "id": "multiply",
+    "locale": "hi",
+    "jobId": "vo_6d312ef54b8b3d5179b88fcc846eb086a8bce06eb3afb70347db079f39002415",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "multiply-hi"
+    ]
+  },
+  {
+    "id": "zero",
+    "locale": "gu",
+    "jobId": "vo_fe2373fd6ad4863bfc184bc29d15e20716ef2bd555c273106e6aefc85a9034f8",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "zero-gu",
+      "subitize-gu",
+      "numberline-gu"
+    ]
+  },
+  {
+    "id": "count",
+    "locale": "gu",
+    "jobId": "vo_5b59485bd30fed70408f58708af9e951077b1d32b00132de55a64a42b3933269",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "count-gu"
+    ]
+  },
+  {
+    "id": "add",
+    "locale": "gu",
+    "jobId": "vo_83b461f6daae4724ecbe086a8be9fe931b33a6373c02d71fc7f0027e752d110e",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "add-gu",
+      "subtract-gu",
+      "compare-gu"
+    ]
+  },
+  {
+    "id": "multiply",
+    "locale": "gu",
+    "jobId": "vo_137caf5323ca89fca616faf87a637b674499b49fcf7ae276ad12c7878500e941",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "multiply-gu"
+    ]
+  },
+  {
+    "id": "place",
+    "locale": "gu",
+    "jobId": "vo_79dd7c72aaa28a23cd5f2331b4e59985370eacb889fbb1c6f9333f08bf96d79b",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "place-gu"
+    ]
+  },
+  {
+    "id": "regroup",
+    "locale": "gu",
+    "jobId": "vo_89d6e70b246fe9c766e113f90a004108747910df0a8dbf36efec4ac8d86c4b3d",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "regroup-gu"
+    ]
+  },
+  {
+    "id": "share",
+    "locale": "gu",
+    "jobId": "vo_8474c338fc68f83c1f23123ffb937fd5c3789340ef4472acaf4da09e23805de0",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "share-gu"
+    ]
+  },
+  {
+    "id": "fractions",
+    "locale": "hi",
+    "jobId": "vo_906c7794b7ade6cd78747cd28b3da75d5ef2dbc29fa7278e5477279c87299fe8",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "fractions-hi"
+    ]
+  },
+  {
+    "id": "fractions",
+    "locale": "gu",
+    "jobId": "vo_97d01706ec3203ab2255a879710f19b76eded0f27d563140067361dbf8c35f22",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "fractions-gu"
+    ]
+  },
+  {
+    "id": "patterns",
+    "locale": "gu",
+    "jobId": "vo_fd18fd031174b83b4641d70a98d151971a8984b9451d06acaf31457c31fb8831",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "patterns-gu"
+    ]
+  },
+  {
+    "id": "shapes",
+    "locale": "hi",
+    "jobId": "vo_7457215b48160e1efd3a27f48b06b19e20d1074320778efd498c533ff29bd34f",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "shapes-hi"
+    ]
+  },
+  {
+    "id": "shapes",
+    "locale": "gu",
+    "jobId": "vo_9c23a961c015a6a3e40fd4b81a3d1e039752f071b02b93f2be029ac7a3be0ebe",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "shapes-gu"
+    ]
+  },
+  {
+    "id": "everyday",
+    "locale": "gu",
+    "jobId": "vo_c5dea37cb971cb48f41937564cf3af12edaa99a103f53bdbd71fec5d1e6e644b",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "everyday-gu"
+    ]
+  },
+  {
+    "id": "mental",
+    "locale": "gu",
+    "jobId": "vo_e485e726cfd8296d608f9b024e6536dd4e5c82424e97b75ff7f579dc4d7a2163",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "mental-gu"
+    ]
+  },
+  {
+    "id": "zero",
+    "locale": "hi",
+    "jobId": "vo_75fbb84a6fe5b44c8d1d0d2c9e69d788137c49f46a8f21938f3aebb411a1ffe8",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "zero-hi"
+    ]
+  },
+  {
+    "id": "numberline",
+    "locale": "hi",
+    "jobId": "vo_38792e0c28edb692f50463bc251926e54bf20db1dd4dac33b5deadfc103260c0",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "numberline-hi"
+    ]
+  },
+  {
+    "id": "skip",
+    "locale": "gu",
+    "jobId": "vo_68624df78e87a8fc06f2df9d95bd10781936818fb35b25b092e66838a50cf550",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "skip-gu"
+    ]
+  },
+  {
+    "id": "bonds",
+    "locale": "gu",
+    "jobId": "vo_e189880ea8dd090a9416cfd59a9fc5eae8ee35d4a82c7fa674089300849cdf68",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "bonds-gu"
+    ]
+  },
+  {
+    "id": "double",
+    "locale": "hi",
+    "jobId": "vo_406188aea4b21ef93e0afa94f5f09c2fc966c8f983dc9b2dcd058b94f1b8d0bf",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "double-hi"
+    ]
+  },
+  {
+    "id": "double",
+    "locale": "gu",
+    "jobId": "vo_f7fb45e7f47746b21ba38fef669400a039d317a6cc53bb87f98d923bdcd38172",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "double-gu"
+    ]
+  },
+  {
+    "id": "half",
+    "locale": "gu",
+    "jobId": "vo_39dad392404005f7793e7c06a8de562719ca33bb306f1caabd460133a0df766d",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "half-gu"
+    ]
+  },
+  {
+    "id": "odd",
+    "locale": "hi",
+    "jobId": "vo_6f6bf7694c8b2e4962de198494d2fb54d31b28043d82cdd8bf5fa0acad8d036e",
+    "status": "failed",
+    "attached": false,
+    "attachedClips": []
+  },
+  {
+    "jobId": "vo_754c694ab86df7b22bdecdba4c12267870e4d63137b7d4ddac9e80d416c14c9e",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "odd-hi"
+    ]
+  },
+  {
+    "jobId": "vo_6164b09840872491e7b9b1f2aa9853bf8ec80bc972d0903941ef2c8316b4aa7f",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "odd-gu"
+    ]
+  },
+  {
+    "jobId": "vo_87d86813365922babe8b527a33c6817dcb1ca1bf211eab8fed6d145702162962",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "clock-hi"
+    ]
+  },
+  {
+    "jobId": "vo_6ebe9ab1c0825e6a85b44e680b00646748d8b10d43f2982192d4b6fa805bcf9e",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "clock-gu"
+    ]
+  },
+  {
+    "jobId": "vo_d3300e3c63fdd4a4b7edbf1f724051f74f4462358cb4c0d109be2edd0828ee74",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "money-hi"
+    ]
+  },
+  {
+    "jobId": "vo_730802305dd49df8d6b0bd6daa6f1f9e5fc954d2b40e0b416dad8e7a393adf35",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "money-gu"
+    ]
+  },
+  {
+    "jobId": "vo_c79714f116a76ead62563f4725c4b4b16f627798888f6ae5b436ac41d4295fea",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "symmetry-hi"
+    ]
+  },
+  {
+    "jobId": "vo_690b689cffcddd0e7522dea9202520f6e8af619e78fd05b39d266a06fcb20774",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "symmetry-gu"
+    ]
+  },
+  {
+    "jobId": "vo_79783c360c72e1224b3bde9d2bfb0d3dd840f26a799889339e422f1d3d91fcfc",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "balance-hi"
+    ]
+  },
+  {
+    "jobId": "vo_fe20d109aff8afbae5eaf46052a90310470f08a9228d7dfc90595e8e700bdacc",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "balance-gu"
+    ]
+  },
+  {
+    "jobId": "vo_f762aa5f869881163221b019d5aa36e675ec5ad896e94290c7df3ac455230e94",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "complement-hi"
+    ]
+  },
+  {
+    "jobId": "vo_0817b15e738d8c7140f89ff15ca588c27cd983227b90769605f86a86ae2aa0b1",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "complement-gu"
+    ]
+  },
+  {
+    "jobId": "vo_5a8ea3870af4b76ae05a449be0980d6c7b48922fb8acaa2b361c28ca0965922d",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "eleven-hi"
+    ]
+  },
+  {
+    "jobId": "vo_39ee75eb635314f0b2140f525ac9c4324bef1a00355380dc415008db41a7a1de",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "eleven-gu"
+    ]
+  },
+  {
+    "jobId": "vo_16382e78a631f7d2387aa0fd42e62490f1149f7168423a1925ffe930b0c48275",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "squarefive-hi"
+    ]
+  },
+  {
+    "jobId": "vo_044944e1dc70400db27de2ff885a95230a61f12ccf16dc78a7b8063773ddf39d",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "squarefive-gu"
+    ]
+  },
+  {
+    "jobId": "vo_0aabda6a3a251996617a349d4332e89ac19f5ea4f36ba40b4bae5348836e9415",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "lines-hi"
+    ]
+  },
+  {
+    "jobId": "vo_a9bf1b3589137e233c25f2ce02fadd2a93dedab4a2f2844ccff9aef1bbd213f9",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "lines-gu"
+    ]
+  },
+  {
+    "jobId": "vo_963e7147b675856a4dd83978c3279a038b435c8358cb372d8f9c6326e514ddf7",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "soroban-hi"
+    ]
+  },
+  {
+    "jobId": "vo_9cff6b2203f2712425e37ca43858747fc43457277e66b7f6c5e9de244490cc2b",
+    "status": "completed",
+    "attached": true,
+    "attachedClips": [
+      "soroban-gu"
+    ]
+  }
+]
